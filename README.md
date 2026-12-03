@@ -2,7 +2,7 @@
 
 > **Personal engineering portfolio & project roadmap** styled in a **Cyber-Renaissance** dark aesthetic. Built to showcase defensive security utilities, log forensics tools, and low-level system automation.
 
-🔗 **Live Demo:** [r-gervex.github.io](https://github.io)
+🔗 **Live Demo:** [r-gervex.github.io](https://r-gervex.github.io/)
 
 ---
 
