@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>R-GerVex // Information Security & Automation</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">[ R-GERVEX ]</a>
+      <nav class="nav-links">
+        <a href="#skills">01. ARSENAL</a>
+        <a href="#projects">02. DEPLOYMENTS</a>
+        <a href="#approach">03. APPROACH</a>
+        <a href="#contact">04. CONNECT</a>
+      </nav>
+      <div class="status-badge">
+        <span class="pulse-dot"></span>
+        <span>AVAILABLE FOR HIRE</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- БЛОК 0: HERO -->
+    <section class="hero section">
+      <div class="zigzag-bg bg-left parallax-scroll" data-speed="0.12">
+        <img src="assets/block0.jpg" alt="Imperial Cyber Helmet" />
+      </div>
+
+      <div class="container hero-center-box">
+        <p class="mono-tag">// SYSTEM ARCHITECT & INFOSEC SPECIALIST</p>
+        <h1 class="scramble-title" data-value="ROMAN // R-GERVEX">ROMAN // R-GERVEX</h1>
+        <p class="hero-desc">
+          Designing defensive security utilities, log forensics tools, and low-level system automation.
+          Focused on clean architecture and full control beneath the surface.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">EXPLORE PROJECTS</a>
+          <a href="#contact" class="btn btn-outline">ESTABLISH CONTACT</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 01: TECHNICAL ARSENAL -->
+    <section id="skills" class="section reveal">
+      <div class="zigzag-bg bg-right arsenal-bg parallax-scroll" data-speed="0.16">
+        <img src="assets/block1.jpg" alt="Neo-Classical Statue" />
+      </div>
+
+      <div class="container">
+        <h2 class="section-title"><span class="gold">01 //</span> TECHNICAL ARSENAL</h2>
+        <div class="cards-grid three-cols">
+          <div class="glass-card tilt-card">
+            <div class="card-index">MODULE_01</div>
+            <h3>Core Programming</h3>
+            <p>Building fast system utilities, log parsers, and structured database integrations.</p>
+            <div class="tag-list">
+              <span>Python</span><span>C++</span><span>MySQL</span><span>SQLite</span><span>Batchfile</span>
+            </div>
+          </div>
+
+          <div class="glass-card tilt-card">
+            <div class="card-index">MODULE_02</div>
+            <h3>Security & Systems</h3>
+            <p>Hardening Linux environments, cryptographic protection, and incident forensics.</p>
+            <div class="tag-list">
+              <span>Linux Hardening</span><span>AES-256 / SHA-256</span><span>Log Forensics</span><span>Network Analysis</span>
+            </div>
+          </div>
+
+          <div class="glass-card tilt-card">
+            <div class="card-index">MODULE_03</div>
+            <h3>Web & Engineering</h3>
+            <p>Developing responsive reporting dashboards and interactive web interfaces.</p>
+            <div class="tag-list">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 02: DEPLOYMENTS & ROADMAP -->
+    <section id="projects" class="section reveal">
+      <div class="zigzag-bg bg-left deployments-bg parallax-scroll" data-speed="0.18">
+        <img src="assets/block2.jpg" alt="Classical Sculpture" />
+      </div>
+
+      <div class="container">
+        <div class="section-header-flex">
+          <h2 class="section-title"><span class="gold">02 //</span> DEPLOYMENTS & ROADMAP</h2>
+          <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="deployed">DEPLOYED</button>
+            <button class="filter-btn" data-filter="planned">PLANNED</button>
+          </div>
+        </div>
+
+        <div class="cards-grid two-cols" id="projects-grid">
+          <article class="glass-card project-card tilt-card" data-status="deployed">
+            <div class="project-top">
+              <span class="badge deployed">DEPLOYED</span>
+              <a href="https://github.com" target="_blank" class="repo-link">SOURCE &#8599;</a>
+            </div>
+            <h3>SSH Bruteforce Analyzer</h3>
+            <p>Automated Linux auth.log parser that detects brute-force patterns, stores threat metrics in SQLite, and generates visual HTML incident reports.</p>
+            <div class="tag-list">
+              <span>Python</span><span>SQLite</span><span>Regex</span><span>HTML Report</span>
+            </div>
+          </article>
+          <article class="glass-card project-card tilt-card" data-status="deployed">
+            <div class="project-top">
+              <span class="badge deployed">DEPLOYED</span>
+              <a href="https://github.com" target="_blank" class="repo-link">SOURCE &#8599;</a>
+            </div>
+            <h3>8GB VRAM System Optimizer</h3>
+            <p>Low-level Windows memory, process priority, and NVMe pagefile tuning utility engineered to stabilize high-load graphics workloads under strict VRAM limits.</p>
+            <div class="tag-list">
+              <span>Batchfile</span><span>Windows Internals</span><span>Memory Tuning</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card" data-status="planned">
+            <div class="project-top">
+              <span class="badge planned">PLANNED</span>
+              <span class="repo-link muted">IN QUEUE</span>
+            </div>
+            <h3>SecureVault</h3>
+            <p>Cryptographic local password manager and file encryption utility utilizing PBKDF2 key derivation and AES-256-GCM authenticated encryption.</p>
+            <div class="tag-list">
+              <span>Python</span><span>Cryptography</span><span>AES-256</span><span>SQLite</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card" data-status="planned">
+            <div class="project-top">
+              <span class="badge planned">PLANNED</span>
+              <span class="repo-link muted">IN QUEUE</span>
+            </div>
+            <h3>SysGuard-FIM</h3>
+            <p>Real-time File Integrity Monitor written in C++ to track unauthorized modifications, permission changes, and SHA-256 hash mismatches across critical directories.</p>
+            <div class="tag-list">
+              <span>C++</span><span>SHA-256</span><span>OS API</span><span>InfoSec</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card" data-status="planned">
+            <div class="project-top">
+              <span class="badge planned">PLANNED</span>
+              <span class="repo-link muted">IN QUEUE</span>
+            </div>
+            <h3>NetSentinel</h3>
+            <p>Lightweight network packet analyzer and Mini-IDS capable of detecting port scans and anomalous traffic spikes with a MySQL-backed web dashboard.</p>
+            <div class="tag-list">
+              <span>Python</span><span>MySQL</span><span>TCP/IP</span><span>HTML/CSS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 03: ENGINEERING APPROACH -->
+    <section id="approach" class="section approach-section reveal">
+      <div class="zigzag-bg approach-bg parallax-scroll" data-speed="0.14">
+        <img src="assets/block3.jpg" alt="Perseus with the Head of Medusa" />
+      </div>
+
+      <div class="container">
+        <h2 class="section-title"><span class="gold">03 //</span> ENGINEERING APPROACH</h2>
+        <div class="approach-offset-layout">
+          <div class="approach-list">
+            <div class="approach-item">
+              <span class="approach-num">01</span>
+              <h3>Low-Level Clarity</h3>
+              <p>Understanding how memory, processes, logs, and network packets behave under the hood instead of relying on black-box wrappers.</p>
+            </div>
+            <div class="approach-item">
+              <span class="approach-num">02</span>
+              <h3>Defensive by Design</h3>
+              <p>Building tools with least-privilege principles, input validation, and automated auditing to minimize attack surfaces.</p>
+            </div>
+            <div class="approach-item">
+              <span class="approach-num">03</span>
+              <h3>Modular Architecture</h3>
+              <p>Separating parsing, storage, and reporting layers so every tool remains easy to maintain, test, and scale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 04: ESTABLISH CONNECTION -->
+    <section id="contact" class="section connect-section reveal">
+      <div class="container">
+        <h2 class="section-title"><span class="gold">04 //</span> ESTABLISH CONNECTION</h2>
+
+        <div class="fresco-stage" id="fresco-parallax">
+          <img src="assets/block4.png" alt="The Creation of Connection" class="fresco-img" id="fresco-img" />
+          <div class="fresco-vignette"></div>
+          <div class="spark-flash" id="spark-flash"></div>
+
+          <button type="button" class="spark-point" id="fresco-spark" aria-label="Ignite Connection">
+            <span class="spark-core"></span>
+            <span class="spark-wave"></span>
+            <span class="spark-wave wave-2"></span>
+            <span class="spark-label">[ CLICK SPARK TO CONNECT ]</span>
+          </button>
+        </div>
+
+        <div class="connect-grid spark-reveal" id="connect-cards">
+          <a href="https://github.com" target="_blank" class="connect-card">
+            <span class="connect-label">CODE REPOSITORY</span>
+            <span class="connect-val">://github.com &#8599;</span>
+          </a>
+
+          <a href="https://t.me" target="_blank" class="connect-card">
+            <span class="connect-label">DIRECT MESSENGER</span>
+            <span class="connect-val">t.me/rgervex &#8599;</span>
+          </a>
+
+          <a href="https://vk.ru" target="_blank" class="connect-card">
+            <span class="connect-label">SOCIAL NETWORK</span>
+            <span class="connect-val">vk.ru/rgervex &#8599;</span>
+          </a>
+
+          <button type="button" id="copy-email" class="connect-card email-btn" data-email="gaevufa1234567@gmail.com">
+            <span class="connect-label">ELECTRONIC MAIL (CLICK TO COPY)</span>
+            <span class="connect-val">gaevufa1234567@gmail.com</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 R-GERVEX // ROMAN</p>
+      <p class="mono-tag">SYSTEM STATUS: <span class="gold">ONLINE</span></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast">[&#10003;] Email copied to clipboard</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
